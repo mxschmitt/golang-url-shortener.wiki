@@ -12,6 +12,6 @@ Examples:
 
 | Key | Value |
 | --- | ----- |
-| GUS_GENERAL_ENABLEDEBUGMODE | 0 |
-| GUS_GENERAL_SHORTEDIDLENGTH | 8 |
-| GUS_GENERAL_DATADIR | /opt/shortener/data |
+| GUS_ENABLE_DEBUG_MODE | 0 |
+| GUS_SHORTED_ID_LENGTH | 8 |
+| GUS_DATA_DIR | /opt/shortener/data |
