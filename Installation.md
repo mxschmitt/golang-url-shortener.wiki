@@ -21,7 +21,7 @@ Requirements:
 
 Start by getting the repository:
 
-`go get github.com/maxibanki/golang-url-shortener`
+`go get -d github.com/maxibanki/golang-url-shortener`
 
 You can ignore the 'no buildable Go source files in' warning. That just means that the compiler can't find the not yet static built frontend and template files. Next go into the downloaded folder.
 
