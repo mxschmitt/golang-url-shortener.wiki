@@ -2,7 +2,11 @@
 
 ## Docker
 
-TODO
+TODO (see docker-compose.yml below)
+
+## Docker Compose
+
+An example docker-compose.yml file is located [here](https://github.com/maxibanki/golang-url-shortener/blob/master/docker-compose.yml).
 
 ## Prebuilt Binaries
 
