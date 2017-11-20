@@ -21,7 +21,7 @@ Requirements:
 - Node.js
 - Yarn
 - Make
-- Golang with correctly set GOPATH and `GOPATH/bin` to the `PATH` environment variable
+- Golang 1.9+ with correctly set `GOPATH` and `GOPATH/bin` to the `PATH` environment variable
 
 Start by getting the repository:
 
