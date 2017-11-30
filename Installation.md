@@ -2,7 +2,14 @@
 
 ## Docker
 
-TODO (see docker-compose.yml below)
+```
+docker run -d -p 8080:8080 \
+-e GUS_BASE_URL='https://so.sh0rt.cat' \
+-e GUS_GOOGLE_CLIENT_ID='Your ClientID' \
+-e GUS_GOOGLE_CLIENT_SECRET='Your ClientSecret' maxibanki/golang_url_shortener
+```
+
+For more information check out the docker-compose.yml.
 
 ## Docker Compose
 
