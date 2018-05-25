@@ -2,7 +2,7 @@
 
 ## Configuration via a file
 
-The configuration is a YAML file. An example is located [here](https://github.com/maxibanki/golang-url-shortener/blob/master/build/config.yaml).
+The configuration is a YAML file. An example is located [here](https://github.com/mxschmitt/golang-url-shortener/blob/master/build/config.yaml).
 
 ## Configuration via Environment Variables
 
