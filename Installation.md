@@ -34,8 +34,6 @@ Start by getting the repository:
 
 `go get -d github.com/mxschmitt/golang-url-shortener`
 
-You can ignore the 'no buildable Go source files in' warning. That just means that the compiler can't find the not yet static built frontend and template files. Next go into the downloaded folder.
-
 `cd $GOPATH/src/github.com/mxschmitt/golang-url-shortener`
 
 Now we can execute our [Makefile](https://github.com/mxschmitt/golang-url-shortener/blob/master/Makefile) which builds the binaries from source. To see the build steps, you can take a look at it.
